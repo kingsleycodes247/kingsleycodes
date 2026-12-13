@@ -21,7 +21,7 @@ def env_list(name, default=""):
     return [x.strip() for x in os.environ.get(name, default).split(",") if x.strip()]
 
 
-DEBUG = True
+DEBUG = False
 SECRET_KEY = '(j1)q7rljoyms(9lqk73cekw#kio$4-l@0_c*126ajv9c*)918'
 
 SITE_URL = env("SITE_URL", "https://www.kingsleycodes.com").rstrip("/")
@@ -30,7 +30,7 @@ CSRF_TRUSTED_ORIGINS = env_list(
     "CSRF_TRUSTED_ORIGINS", "https://kingsleycodes.com,https://www.kingsleycodes.com"
 )
 if DEBUG:
-    CSRF_TRUSTED_ORIGINS += ["http://localhost:5173", "http://127.0.0.1:5173"]
+    CSRF_TRUSTED_ORIGINS += ["http://localhost:5173", "http://127.0.0.1:5173", "https://www.kingsleycodes.com"]
 ADMIN_URL = env("ADMIN_URL", "django-admin/").strip("/") + "/"
 
 INSTALLED_APPS = [
