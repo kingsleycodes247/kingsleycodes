@@ -183,7 +183,7 @@ CSP_EXTRA = {
     "script": (env("CSP_SCRIPT_SRC") or "").split(),
     "connect": (env("CSP_CONNECT_SRC") or "").split(),
 }
-GEOIP_DB_PATH = ''
+#GEOIP_DB_PATH = ''
 
 LOGGING = {
     "version": 1,
