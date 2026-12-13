@@ -22,7 +22,7 @@ def env_list(name, default=""):
 
 
 DEBUG = True
-SECRET_KEY = '(j1)q7rljoyms(9lqk73cekw#kio$4-l@0_c*126ajv9c*)918'
+SECRET_KEY = 
 
 SITE_URL = env("SITE_URL", "https://www.kingsleycodes.com").rstrip("/")
 ALLOWED_HOSTS = env_list("ALLOWED_HOSTS", "localhost,127.0.0.1,kingsleycodes.com,www.kingsleycodes.com")
