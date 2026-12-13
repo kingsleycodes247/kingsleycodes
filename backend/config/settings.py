@@ -22,7 +22,7 @@ def env_list(name, default=""):
 
 
 DEBUG = True
-SECRET_KEY = 
+SECRET_KEY = '(j1)q7rljoyms(9lqk73cekw#kio$4-l@0_c*126ajv9c*)918'
 
 SITE_URL = env("SITE_URL", "https://www.kingsleycodes.com").rstrip("/")
 ALLOWED_HOSTS = env_list("ALLOWED_HOSTS", "localhost,127.0.0.1,kingsleycodes.com,www.kingsleycodes.com")
@@ -183,7 +183,7 @@ CSP_EXTRA = {
     "script": (env("CSP_SCRIPT_SRC") or "").split(),
     "connect": (env("CSP_CONNECT_SRC") or "").split(),
 }
-GEOIP_DB_PATH = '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'
+GEOIP_DB_PATH = ''
 
 LOGGING = {
     "version": 1,
