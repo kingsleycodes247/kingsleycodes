@@ -1,0 +1,14 @@
+# Python / Django
+__pycache__/
+*.pyc
+.venv/
+venv/
+backend/.env
+backend/db.sqlite3
+backend/media/*
+!backend/media/.gitkeep
+backend/staticfiles/
+backend/.cache/
+# Node
+frontend/node_modules/
+# NOTE: backend/frontend_dist/ is committed on purpose, so the VPS does not need Node.

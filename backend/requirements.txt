@@ -1,0 +1,12 @@
+Django>=5.2,<6.1
+djangorestframework>=3.16,<4
+gunicorn>=23.0
+whitenoise>=6.9
+psycopg[binary]>=3.2
+python-dotenv>=1.0
+Pillow>=11.0
+Markdown>=3.7
+nh3>=0.2.20
+# Optional: country detection from IP when not behind Cloudflare.
+# Download the free GeoLite2-Country.mmdb from MaxMind, set GEOIP_DB_PATH in .env, then:
+# geoip2>=5.0
